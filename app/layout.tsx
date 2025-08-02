@@ -16,6 +16,7 @@ export default function RootLayout({
     <html lang="en">
       <head>
         <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+        <link rel="preload" href="https://unpkg.com/@elevenlabs/convai-widget-embed" as="script" />
         <style>{`
 html {
   font-family: ${GeistSans.style.fontFamily};
