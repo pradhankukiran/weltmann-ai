@@ -59,7 +59,7 @@ export default function ElevenLabsAgentPage() {
             )}
             
             {scriptLoaded && (
-              <elevenlabs-convai agent-id="agent_4001k1jp3xa7fjy88mxg1q6c5bnb"></elevenlabs-convai>
+              <elevenlabs-convai agent-id="agent_5601k2phgacfe48v6ctb1tfqw55t"></elevenlabs-convai>
             )}
           </div>
         </div>
